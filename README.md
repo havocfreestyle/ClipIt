@@ -9,7 +9,7 @@ Everything runs on your own computer. No account, no upload, no subscription.
 Get **ClipIt-Setup.exe** from the [latest release](../../releases/latest) and run it.
 
 - Windows 10 or 11, 64-bit
-- About 2 GB of free space, plus room for recordings
+- About 4 GB of free space, plus room for recordings
 - An NVIDIA graphics card makes subtitles and rendering much faster, but isn't required
 
 Windows may show "Windows protected your PC" because the installer isn't signed. Click **More info**, then **Run anyway**.
